@@ -1,4 +1,5 @@
 {
     "gitdoc.enabled": true,
+    "gitdoc.commitValidationLevel": "none",
     "files.autoSave": "afterDelay"
 }
