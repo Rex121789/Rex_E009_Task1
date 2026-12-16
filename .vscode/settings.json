@@ -1,5 +1,6 @@
 {
     "gitdoc.enabled": true,
     "gitdoc.commitValidationLevel": "none",
-    "files.autoSave": "afterDelay"
+    "files.autoSave": "afterDelay",
+    "html.format.wrapLineLength": 79
 }
