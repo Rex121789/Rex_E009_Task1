@@ -1,8 +1,15 @@
 body {
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+    font-family: geneva, verdana, sans-serif;
+    color: #000000;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
 }
 header {
     background-color:#ffe4c4;
     text-align: center;
     padding: 10px;
+}
+h1 {
+    font-family: geneva, verdana, sans-serif;
 }
