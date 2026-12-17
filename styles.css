@@ -1,5 +1,5 @@
 
-body {  /* body element selector (1 of 2) */
+body {  /* element selector (1 of 2) */
     font-family: geneva, verdana, sans-serif;   /* typography property: font family */
     color: beige;   /* typography property: color */
     font-size: 16px;    /* typography propery: font size */
@@ -9,7 +9,7 @@ body {  /* body element selector (1 of 2) */
     background-color: #000000;
 }
 
-main {  /* main element selector (2 of 2) */
+main {  /* element selector (2 of 2) */
     max-width: 900px;
     margin: 0;
     padding: 20px;
