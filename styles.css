@@ -56,8 +56,8 @@ nav a:hover {
 .card {
     background-color:rgb(28, 26, 26);
     border: 5px;
-    margin: 0;
-    padding: 0;
+    margin: 10px;
+    padding: 10px;
 }
 
 .headshot {
@@ -97,6 +97,10 @@ input[type="text"] {
 }
 
 input[type="submit"] {
-    background-color: none;
-    
+    background-color: grey;
+    color: #000000;
+    border: 10px;
+    border-radius: 5px;
+    padding: 5px 5px;
+    font-size: 16px;
 }
