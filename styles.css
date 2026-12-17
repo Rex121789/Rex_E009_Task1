@@ -41,7 +41,7 @@ nav ul {
 }
 
 nav a {
-    color: #0000ff;
+    color: beige;
     text-decoration: underline;
     font-size: 18px;
     margin: 0;
@@ -101,7 +101,7 @@ input[type="submit"] {
     color: #000000;
     border: 10px;
     border-radius: 5px;
-    padding: 10px 10px;
+    padding: 10px;
     font-size: 16px;
 }
 
@@ -117,4 +117,59 @@ footer {
     font-size: 12px;
     padding: 10px;
     margin-top: 20px;
+}
+
+/*----- MEDIA SCREENS -----*/
+@media screen and (max-width: 375px) {
+    body {
+        font-size: 14px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    nav-ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 5px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    .headshot {
+        width: 140px;
+    }
+}
+
+/*----- DESKTOP SCREENS -----*/
+@media screen and (min-width: 1024px) {
+    body {
+        font-size: 18px;
+    }
+    
+    h1 {
+        font-size: 36px;
+    }
+    
+    main {
+        max-width: 1000px;
+        padding: 40px;
+    }
+
+    .headshot {
+        float: center;
+        width: 220px;
+        margin: 25px;
+    }
+
+    #about {
+        overflow: auto;
+    }
 }
