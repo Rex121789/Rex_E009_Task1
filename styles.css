@@ -54,14 +54,14 @@ nav a:hover {
     color: #000000;
 }
 
-.card {
+.card { /* .card class selector (1 of 2) */
     background-color:rgb(28, 26, 26);
     border: 5px;
     margin: 10px;
     padding: 10px;
 }
 
-.headshot {
+.headshot { /* .headshot class selector (2 of 2) */
     display:flex;
     width: 125px;
     height: auto;
@@ -75,7 +75,7 @@ nav a:hover {
     border-right: 6px solid rgb(55, 48, 48);
 }
 */
-#skills h3 {
+#skills h3 {    /* id selector (1 of 1) */
     font-style: italic;
     color: beige;
     font-size: 16px;
