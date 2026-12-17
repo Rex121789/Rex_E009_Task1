@@ -101,6 +101,20 @@ input[type="submit"] {
     color: #000000;
     border: 10px;
     border-radius: 5px;
-    padding: 5px 5px;
+    padding: 10px 10px;
     font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: darkgray;
+    color: #000000;
+}
+
+footer {
+    text-align: center;
+    background-color: none;
+    color: beige;
+    font-size: 12px;
+    padding: 10px;
+    margin-top: 20px;
 }
