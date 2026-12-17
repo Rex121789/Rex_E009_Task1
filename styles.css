@@ -39,3 +39,11 @@ nav ul {
     margin: 20px;
     padding: 0 0 0 0;
 }
+
+nav a {
+    color: #0000ff;
+    text-decoration: underline;
+    font-size: 18px;
+    margin: 0;
+    padding: 0;
+}
