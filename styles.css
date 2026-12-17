@@ -32,7 +32,7 @@ h2 {
     text-align: center;
 }
 
-nav ul {
+nav ul {    /* descendant selector (1 of 1) */
     display: flex;
     justify-content: space-around;
     gap: 0;
