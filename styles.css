@@ -150,7 +150,7 @@ footer {
     }
 
     .headshot {
-        width: 140px;
+        width: 100px;
     }
 }
 
@@ -170,9 +170,9 @@ footer {
     }
 
     .headshot {
-        float: center;
-        width: 175px;
-        margin: 15px;
+        display: block;
+        width: 150px;
+        margin: 0 auto;
     }
 
     #about {
