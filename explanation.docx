@@ -45,7 +45,19 @@ CODE EXAMPLE 1-
     padding: 10px;
 }
 
-Colors help to 
+Colors help to provide contrast between elements, such as background and text, so the information can be easily processed.
+CODE EXAMPLE 2-
+body {  /* ELEMENT SELECTOR (1 of 2) */
+    font-family: geneva, verdana, sans-serif;   /* TYPOGRAPHY PROPERTY: FONT FAMILY */
+    color: beige;   /* TYPOGRAPHY PROPERTY: COLOR */
+    font-size: 16px;    /* TYPOGRAPHY PROPERTY: FONT SIZE */
+    margin: 0;  /* MARGIN PROPERTIES */
+    padding: 0; /* PADDING PROPERTIES */
+    text-align: center;
+    background-color: #000000;
+}
+
+Typography is
 
 
 3.  Explain the responsive design approach, including one technique used to ensure the web page adapts to different screen sizes and one relevant code snippet from the web page files to reinforce the explanation.
