@@ -4,7 +4,7 @@ C.  Write an explanation document (.docx) by doing the following:
 Semantic HTML elements are elements that directly describe what they represent, unlike generic ones such as <div> or <span>.
 
 One semantic HTML element I used was <nav>, which describes a set of links for navigating the site. This is useful for quickly navigating a site, especially for individuals with impairments.
-    CODE EXAMPLE 1-
+CODE EXAMPLE 1-
 <nav>
 <!--"nav" is used to name a section of a document for ease of use and easier navigation of sections.-->
     <ul>
@@ -14,7 +14,23 @@ One semantic HTML element I used was <nav>, which describes a set of links for n
     </ul>
 </nav>
 
-Another semantic HTML element I used was <
+Another semantic HTML element I used was <form>, which describes a section that is design to allow the user to submit information for inquiries or to improve the site.
+CODE EXAMPLE 2-
+<form action="#" method="POST"> <!--ONE FORM (1 of 1)-->
+    <p>
+        <label for="first">First Name:</label>  <!--NAME LABEL (1 of 1)-->
+        <input type="text" name="first" id="first"> <!--NAME LABEL FIELD & INPUT "TEXT" (1 of 1)-->
+    </p>
+    <p>
+        <label for="email">Email:</label>   <!--EMAIL LABEL (1 of 1)-->
+        <input type="email" name="email" id="email">    <!--EMAIL LABEL FIELD & INPUT "EMAIL" (1 of 1)-->
+    </p>
+    <p>
+        <label for="message">Message:</label>   <!--MESSAGE LABEL (1 of 1)-->
+        <textarea name="message" id="message" rows="5"></textarea>  <!--MESSAGE LABEL FIELD & ELEMENT "TEXTAREA" (1 of 1)-->
+    </p>
+    <input type="submit">   <!--SUBMIT BUTTON & ELEMENT "SUBMIT" (1 of 1)-->
+</form>
 
 
 2.  Explain how the design choices for spacing, colors, and typography work together to enhance the user experience, including one relevant code snippet from the web page files to reinforce each explanation.
