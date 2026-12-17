@@ -1,7 +1,7 @@
 C.  Write an explanation document (.docx) by doing the following:
 
 1.  Explain the use of two semantic HTML elements and their purpose, including one relevant code snippet from the web page files for each element to reinforce the explanation.
-
+Semantic HTML elements are elements that directly describe what they represent, unlike generic ones such as <div> or
 
 
 2.  Explain how the design choices for spacing, colors, and typography work together to enhance the user experience, including one relevant code snippet from the web page files to reinforce each explanation.
