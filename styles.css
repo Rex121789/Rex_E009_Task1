@@ -5,7 +5,7 @@ body {
     margin: 0;
     padding: 0;
     text-align: center;
-    background-color:#ffe4c4;
+    background-color: #ffe4c4;
 }
 
 h1 {
@@ -46,4 +46,9 @@ nav a {
     font-size: 18px;
     margin: 0;
     padding: 0;
+}
+
+nav a:hover {
+    background-color: #00008b;
+    color: #ffffff;
 }
