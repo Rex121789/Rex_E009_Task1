@@ -9,7 +9,7 @@ body {  /* body element selector (1 of 2) */
     background-color: #000000;
 }
 
-main {
+main {  /* main element selector (2 of 2) */
     max-width: 900px;
     margin: 0;
     padding: 20px;
