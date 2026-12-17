@@ -59,7 +59,14 @@ body {  /* ELEMENT SELECTOR (1 of 2) */
 
 Typography is the technique of arranging the text to make it both legible and visually appealing or satisfying.
 CODE EXAMPLE 3-
-
+footer {
+    text-align: center;
+    background-color: none;
+    color: beige;
+    font-size: 12px;
+    padding: 10px;
+    margin-top: 20px;
+}
 
 
 3.  Explain the responsive design approach, including one technique used to ensure the web page adapts to different screen sizes and one relevant code snippet from the web page files to reinforce the explanation.
