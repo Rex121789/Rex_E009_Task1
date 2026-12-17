@@ -68,3 +68,15 @@ nav a:hover {
     border-radius: 50%;
     border: 5px solid rgb(55, 48, 48);
 }
+
+#skills {
+    border-left: 6px solid rgb(55, 48, 48);
+    border-right: 6px solid rgb(55, 48, 48);
+}
+
+#skills h3 {
+    font-style: italic;
+    color: beige;
+    font-size: 16px;
+}
+
