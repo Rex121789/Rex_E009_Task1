@@ -1,6 +1,6 @@
 
 body {  /* body element selector */
-    font-family: geneva, verdana, sans-serif;   /* typography property: font family */
+    font-family: verdana, verdana, sans-serif;   /* typography property: font family */
     color: beige;   /* typography property: color */
     font-size: 16px;    /* typography propery: font size */
     margin: 0;
