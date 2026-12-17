@@ -38,7 +38,14 @@ Design choices are specifically made to provide the user with a desired experien
 
 Spacing is useful because it separates groups to prevent text being jumbled together and to allow the eyes to tell where specific blocks of information end.
 CODE EXAMPLE 1-
+.card { /* CLASS SELECTOR (1 of 2) */
+    background-color:rgb(28, 26, 26);
+    border: 5px;
+    margin: 10px;
+    padding: 10px;
+}
 
+Colors help to 
 
 
 3.  Explain the responsive design approach, including one technique used to ensure the web page adapts to different screen sizes and one relevant code snippet from the web page files to reinforce the explanation.
