@@ -1,15 +1,15 @@
 
-body {  /* element selector (1 of 2) */
-    font-family: geneva, verdana, sans-serif;   /* typography property: font family */
-    color: beige;   /* typography property: color */
-    font-size: 16px;    /* typography propery: font size */
-    margin: 0;  /* margin properties */
-    padding: 0; /* padding properties */
+body {  /* ELEMENT SELECTOR (1 of 2) */
+    font-family: geneva, verdana, sans-serif;   /* TYPOGRAPHY PROPERTY: FONT FAMILY */
+    color: beige;   /* TYPOGRAPHY PROPERTY: COLOR */
+    font-size: 16px;    /* TYPOGRAPHY PROPERTY: FONT SIZE */
+    margin: 0;  /* MARGIN PROPERTIES */
+    padding: 0; /* PADDING PROPERTIES */
     text-align: center;
     background-color: #000000;
 }
 
-main {  /* element selector (2 of 2) */
+main {  /* ELEMENT SELECTOR (2 of 2) */
     max-width: 900px;
     margin: 0;
     padding: 20px;
@@ -32,8 +32,8 @@ h2 {
     text-align: center;
 }
 
-nav ul {    /* descendant selector (1 of 1) */
-    display: flex;  /* flexbox implementation (1 of 1) */
+nav ul {    /* DESCENDANT SELECTOR (1 of 1) */
+    display: flex;  /* FLEXBOX IMPLEMENTATION (1 of 1) */
     justify-content: space-around;
     gap: 0;
     list-style: none;
@@ -49,19 +49,19 @@ nav a {
     padding: 0;
 }
 
-nav a:hover {   /* psuedo-class selector (1 of 1) */
+nav a:hover {   /* PSUEDO-CLASS SELECTOR (1 of 1) */
     background-color: #00008b;
     color: #000000;
 }
 
-.card { /* .card class selector (1 of 2) */
+.card { /* CLASS SELECTOR (1 of 2) */
     background-color:rgb(28, 26, 26);
     border: 5px;
     margin: 10px;
     padding: 10px;
 }
 
-.headshot { /* .headshot class selector (2 of 2) */
+.headshot { /* CLASS SELECTOR (2 of 2) */
     display: block;
     width: 125px;
     height: auto;
@@ -75,7 +75,7 @@ nav a:hover {   /* psuedo-class selector (1 of 1) */
     border-right: 6px solid rgb(55, 48, 48);
 }
 */
-#skills h3 {    /* id selector (1 of 1) */
+#skills h3 {    /* ID SELECTOR (1 of 1) */
     font-style: italic;
     color: beige;
     font-size: 16px;
@@ -129,7 +129,7 @@ footer {
 
 /*----- MEDIA SCREENS -----*/
 
-@media screen and (max-width: 375px) {  /* responsive design using media query for mobile (1 of 1) */
+@media screen and (max-width: 375px) {  /* RESPONSIVE DESIGN USING MEDIA QUERY FOR MOBILE (1 of 1) */
     body {
         font-size: 14px;
     }
@@ -160,7 +160,7 @@ footer {
 
 /*----- DESKTOP SCREENS -----*/
 
-@media screen and (min-width: 1024px) { /* responsive design using media query for desktop (1 of 1) */
+@media screen and (min-width: 1024px) { /* RESPONSIVE DESIGN USING MEDIA QUERY FOR DESKTOP (1 of 1) */
     body {
         font-size: 18px;
     }
