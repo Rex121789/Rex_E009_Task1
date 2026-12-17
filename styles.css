@@ -69,16 +69,22 @@ nav a:hover {
     border: 5px solid rgb(55, 48, 48);
 }
 
-#skills {
+/*#skills {
     border-left: 6px solid rgb(55, 48, 48);
     border-right: 6px solid rgb(55, 48, 48);
 }
-
+*/
 #skills h3 {
     font-style: italic;
     color: beige;
     font-size: 16px;
 }
+
+#skills ul {
+    display: inline-block;
+    text-align: left;
+}
+
 
 /*----- FORM STYLE -----*/
 
