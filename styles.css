@@ -1,16 +1,16 @@
 body {
     font-family: geneva, verdana, sans-serif;
-    color: #000000;
+    color: beige;
     font-size: 16px;
     margin: 0;
     padding: 0;
     text-align: center;
-    background-color: #ffe4c4;
+    background-color: #000000;
 }
 
 h1 {
     font-family: geneva, verdana, sans-serif;
-    color: #000000;
+    color: beige;
     font-size: 42px;
     margin: 0;
     padding: 0;
@@ -18,7 +18,7 @@ h1 {
 
 h2 {
     font-family: geneva, verdana, sans-serif;
-    color: #000000;
+    color: beige;
     font-size: 18px;
     margin: 0;
     padding: 0;
@@ -50,5 +50,21 @@ nav a {
 
 nav a:hover {
     background-color: #00008b;
-    color: #ffffff;
+    color: #000000;
+}
+
+.card {
+    background-color:rgb(28, 26, 26);
+    border: 5px;
+    margin: 0;
+    padding: 0;
+}
+
+.headshot {
+    display:flex;
+    width: 125px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 50%;
+    border: 5px solid rgb(55, 48, 48);
 }
