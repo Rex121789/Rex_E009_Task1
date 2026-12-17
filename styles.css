@@ -8,6 +8,12 @@ body {
     background-color: #000000;
 }
 
+main {
+    max-width: 900px;
+    margin: 0;
+    padding: 20px;
+}
+
 h1 {
     font-family: geneva, verdana, sans-serif;
     color: beige;
@@ -23,12 +29,6 @@ h2 {
     margin: 0;
     padding: 0;
     text-align: center;
-}
-
-main {
-    max-width: 900px;
-    margin: 0;
-    padding: 20px;
 }
 
 nav ul {
