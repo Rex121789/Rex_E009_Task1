@@ -111,11 +111,11 @@ CODE EXAMPLE 2 (css file)-
 E.  Reflect on the AI output by doing the following:
 
 1.  Describe two changes suggested by AI.
-A. AI suggested fixing an error in my syntax.
+A. AI suggested setting each form field as required and placing an email placeholder.
 B. AI also suggested adding smooth scrolling and sticky nav.
 
 2.  Explain how each AI-suggested change affected the functionality, design, or user experience.
-A. I had an element named nav ul, but when I added the responsive design, I called nav-ul.
+A. I used that idea to help make the fields look more professional.
 B. Using sticky nav keeps the navigation links visible at the top of the page.
 
 3.  Describe one clear lesson learned about using AI in web development.
