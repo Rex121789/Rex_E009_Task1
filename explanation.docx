@@ -71,7 +71,12 @@ footer {
 
 3.  Explain the responsive design approach, including one technique used to ensure the web page adapts to different screen sizes and one relevant code snippet from the web page files to reinforce the explanation.
 The responsive design approach is a technique used when coding a website or application to ensure it functions and reads well on multiple different screen sizes or devices.
-I chose to use hardcoded font sizes instead of (small) or (smaller) to have better control over how the code is displayed, but you could use CODE EXAMPLE 1-
+Using the "viewport" name tag matches the devices actual screen and the content tag ensures that the html file recognizes and used the devices width instead of the default.
+CODE EXAMPLE 1 (html file)-
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+Using the @media rule forces the code to check the viewing devices screen and ensures it displays accordingly.
+CODE EXAMPLE 2 (css file)-
 @media screen and (max-width: 375px) {  /* RESPONSIVE DESIGN USING MEDIA QUERY FOR MOBILE (1 of 1) */
     body {
         font-size: 14px;
