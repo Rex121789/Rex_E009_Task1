@@ -86,7 +86,7 @@ CODE EXAMPLE 2 (css file)-
         font-size: 28px;
     }
 
-    nav ul {
+    nav-ul {
         flex-direction: column;
         align-items: center;
         gap: 5px;
@@ -115,7 +115,7 @@ A. AI suggested setting each form field as required and placing an email placeho
 B. AI also suggested adding smooth scrolling and sticky nav.
 
 2.  Explain how each AI-suggested change affected the functionality, design, or user experience.
-A. I used that idea to help make the fields look more professional.
+A. I used that idea to help make the fields behaves more professional.
 B. Using sticky nav keeps the navigation links visible at the top of the page.
 
 3.  Describe one clear lesson learned about using AI in web development.
