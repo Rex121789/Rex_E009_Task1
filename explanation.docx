@@ -112,11 +112,14 @@ E.  Reflect on the AI output by doing the following:
 
 1.  Describe two changes suggested by AI.
 A. AI suggested setting each form field as required and placing an email placeholder.
-B. AI also suggested adding smooth scrolling and sticky nav.
+B. AI also suggested adding sticky nav.
 
 2.  Explain how each AI-suggested change affected the functionality, design, or user experience.
-A. I used that idea to help make the fields behaves more professional.
+A. I used that idea to help make the fields behaves more professionally, required all data to be filled out.
 B. Using sticky nav keeps the navigation links visible at the top of the page.
 
 3.  Describe one clear lesson learned about using AI in web development.
-One clear lesson I have learned, both recently and while working with AI in general, is that the more knowledgeable you are in the subject you are leveraging AI in, the better your results, and the better you can recognize AI hallucinations and when context bloat is eroding your memory window.
+One clear lesson I have learned, both recently and while working with AI in general, is that the more knowledgeable you are in the subject you are leveraging AI in, the better your results, and the better you can recognize AI hallucinations and weak code.
+
+F. Sources and References
+Anthropic. (2026). Claude (Opus 5.5) [Large language model]. https://claude.ai
