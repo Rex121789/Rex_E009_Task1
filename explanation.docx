@@ -111,9 +111,12 @@ CODE EXAMPLE 2 (css file)-
 E.  Reflect on the AI output by doing the following:
 
 1.  Describe two changes suggested by AI.
-
+A. AI suggested fixing an error in my syntax.
+B. AI also suggested adding smooth scrolling and sticky nav.
 
 2.  Explain how each AI-suggested change affected the functionality, design, or user experience.
-
+A. I had an element named nav ul, but when I added the responsive design, I called nav-ul.
+B. Using sticky nav keeps the navigation links visible at the top of the page.
 
 3.  Describe one clear lesson learned about using AI in web development.
+One clear lesson I have learned, both recently and while working with AI in general, is that the more knowledgeable you are in the subject you are leveraging AI in, the better your results, and the better you can recognize AI hallucinations and when context bloat is eroding your memory window.
