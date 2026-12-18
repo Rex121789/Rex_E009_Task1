@@ -55,7 +55,7 @@ nav a:hover {   /* PSUEDO-CLASS SELECTOR (1 of 1) */
 
 .card { /* CLASS SELECTOR (1 of 2) */
     background-color:rgb(28, 26, 26);
-    border: 5px;
+    border: 5px solid rgb(55, 48, 48);
     margin: 10px;
     padding: 10px;
 }
@@ -107,7 +107,7 @@ textarea {
 input[type="submit"] {
     background-color: grey;
     color: #000000;
-    border: 10px;
+    border: 0;
     border-radius: 5px;
     padding: 10px;
     font-size: 16px;
@@ -120,7 +120,7 @@ input[type="submit"]:hover {
 
 footer {
     text-align: center;
-    background-color: none;
+    background-color: transparent;
     color: beige;
     font-size: 12px;
     padding: 10px;
