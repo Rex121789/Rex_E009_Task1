@@ -86,7 +86,7 @@ CODE EXAMPLE 2 (css file)-
         font-size: 28px;
     }
 
-    nav-ul {
+    nav ul {
         flex-direction: column;
         align-items: center;
         gap: 5px;
